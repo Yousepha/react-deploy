@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/react-deploy/static/css/main.f855e6bc.css",
+    "main.js": "/react-deploy/static/js/main.12008ec6.js",
+    "static/js/453.a7f4888f.chunk.js": "/react-deploy/static/js/453.a7f4888f.chunk.js",
+    "static/media/cat.gif": "/react-deploy/static/media/cat.49e11f93acbb5a176ae7.gif",
+    "index.html": "/react-deploy/index.html",
+    "main.f855e6bc.css.map": "/react-deploy/static/css/main.f855e6bc.css.map",
+    "main.12008ec6.js.map": "/react-deploy/static/js/main.12008ec6.js.map",
+    "453.a7f4888f.chunk.js.map": "/react-deploy/static/js/453.a7f4888f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.12008ec6.js"
+  ]
+}
